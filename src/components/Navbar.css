@@ -1,0 +1,40 @@
+.navbar-custom {
+  background-color: var(--color-background);
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(36, 54, 75, 0.12);
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.brand-name:hover {
+  color: var(--color-accent);
+}
+
+.navbar-custom .nav-link {
+  color: var(--color-text);
+  font-weight: 600;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  color: var(--color-accent);
+}
+
+.btn-primary-custom {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: 6px;
+  padding: 10px 22px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
