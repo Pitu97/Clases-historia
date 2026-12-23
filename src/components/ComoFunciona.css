@@ -1,0 +1,100 @@
+.como-funciona {
+  padding: 90px 0;
+  background-color: var(--color-primary);
+}
+
+.como-funciona-header {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-tag {
+  color: var(--color-secondary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.como-funciona-header h2 {
+  font-size: clamp(34px, 4vw, 48px);
+  margin: 15px 0;
+  color: var(--color-white);
+}
+
+.como-funciona-header p {
+  color: var(--color-accent);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.paso-card {
+  height: 100%;
+  padding: 32px;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-accent);
+  border-radius: 14px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.paso-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(41, 35, 33, 0.07);
+}
+
+.paso-numero {
+  display: block;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.paso-icono {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-accent);
+  border-radius: 12px;
+  margin-bottom: 22px;
+  padding: 13px;
+}
+
+.paso-icono img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.paso-card h3 {
+  font-family: var(--font-body);
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.paso-card p {
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .como-funciona {
+    padding: 65px 0;
+  }
+
+  .como-funciona-header {
+    margin-bottom: 35px;
+  }
+
+  .paso-card {
+    padding: 25px;
+  }
+}
