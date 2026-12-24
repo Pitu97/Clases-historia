@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 :root {
-  --color-primary: #24364B;
+  --color-primary: #1b0d02;
   --color-secondary: #D8C5A3;
   --color-background: #F7F4ED;
-  --color-accent: #B18A55;
+  --color-accent: #c4a579;
   --color-text: #343434;
   --color-white: #FFFFFF;
 

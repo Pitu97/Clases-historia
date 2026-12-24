@@ -22,6 +22,12 @@ const materias = [
     icono: latinoamericanaIcon,
     nombre: 'Historia Latinoamericana',
     descripcion: 'La historia de nuestra región'
+  },
+  {
+    id: 4,
+    icono: latinoamericanaIcon,
+    nombre: 'Otra Materia',
+    descripcion: 'Describi el nombre de la materia que queres preparar (Solo modalidad individual)'
   }
 ];
 
