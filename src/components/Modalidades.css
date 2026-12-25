@@ -1,58 +1,64 @@
 .modalidades-section {
-  padding: 60px 0 90px;
-  background-color: var(--color-background);
+  padding: 28px 0 0;
 }
 
 .modalidades-header {
   display: flex;
   align-items: center;
-  gap: 25px;
-  margin-bottom: 35px;
+  gap: 14px;
+  margin-bottom: 20px;
 }
 
 .modalidades-header h2 {
-  font-size: clamp(32px, 4vw, 46px);
-  margin-bottom: 8px;
+  font-size: 27px;
+  margin: 0 0 4px;
 }
 
 .modalidades-header p {
-  color: var(--color-text);
-  font-size: 17px;
+  color: var(--color-text-secondary, #70665E);
+  font-size: 15px;
   margin: 0;
 }
 
 .modalidades-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 }
 
 .modalidad-card {
   display: flex;
   align-items: center;
-  gap: 25px;
-  padding: 25px 30px;
-  background-color: var(--color-white);
-  border: 1px solid var(--color-accent);
-  border-radius: 18px;
-  transition: all 0.3s ease;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  text-align: left;
+  background: var(--color-white);
+  border: 1px solid var(--color-border, #E5DED2);
+  border-radius: 13px;
+  cursor: pointer;
+  transition: border-color 0.2s, opacity 0.2s;
 }
 
-.modalidad-card:hover {
+.modalidad-card:hover:not(:disabled) {
   border-color: var(--color-primary);
-  box-shadow: 0 5px 18px rgba(41, 35, 33, 0.06);
+}
+
+.modalidad-card.seleccionada {
+  border: 1.5px solid var(--color-primary);
 }
 
 .modalidad-icon {
-  width: 90px;
-  height: 90px;
-  min-width: 90px;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--color-primary);
-  border-radius: 16px;
-  padding: 20px;
+  background: var(--color-background-secondary, #F6EBDD);
+  border-radius: 10px;
+  padding: 10px;
 }
 
 .modalidad-icon img {
@@ -63,76 +69,58 @@
 
 .modalidad-info {
   flex: 1;
+  min-width: 0;
 }
 
 .modalidad-info h3 {
   font-family: var(--font-body);
-  font-size: 23px;
+  font-size: 15px;
   font-weight: 700;
-  margin-bottom: 8px;
+  margin: 0 0 3px;
 }
 
 .modalidad-info p {
-  color: var(--color-text);
-  font-size: 17px;
+  color: var(--color-text-secondary, #70665E);
+  font-size: 13px;
   margin: 0;
 }
 
 .modalidad-selector {
-  width: 30px;
-  height: 30px;
-  min-width: 30px;
-  border: 2px solid #B7B2AA;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #B7B2AA;
   border-radius: 50%;
+  font-size: 12px;
+}
+
+.modalidad-card.seleccionada .modalidad-selector {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.modalidad-card.deshabilitada {
+  opacity: 0.4;
+  cursor: not-allowed;
+  background: #F0EEEA;
+}
+
+.modalidad-aviso {
+  margin-top: 12px;
+  color: var(--color-text-secondary, #70665E);
+  font-size: 13px;
 }
 
 @media (max-width: 576px) {
-  .modalidades-section {
-    padding: 45px 0 65px;
-  }
-
-  .modalidades-header {
-    gap: 15px;
-  }
-
-  .modalidad-numero {
-    width: 60px;
-    height: 60px;
-    min-width: 60px;
-    font-size: 22px;
+  .modalidades-list {
+    grid-template-columns: 1fr;
   }
 
   .modalidades-header h2 {
-    font-size: 29px;
-  }
-
-  .modalidades-header p {
-    font-size: 14px;
-  }
-
-  .modalidad-card {
-    gap: 15px;
-    padding: 18px;
-  }
-
-  .modalidad-icon {
-    width: 65px;
-    height: 65px;
-    min-width: 65px;
-    padding: 14px;
-  }
-
-  .modalidad-info h3 {
-    font-size: 18px;
-  }
-
-  .modalidad-info p {
-    font-size: 14px;
-  }
-
-  .modalidad-selector {
-    width: 24px;
-    height: 24px;
-    min-width: 24px;
+    font-size: 24px;
   }
 }
