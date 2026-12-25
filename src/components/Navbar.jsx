@@ -28,7 +28,7 @@ function Navbar() {
           <ul className="navbar-nav ms-auto align-items-lg-center">
 
             <li className="nav-item">
-              <a className="nav-link" href="#contacto">
+              <a className="nav-link" href="#como-funciona">
                 Como funciona
               </a>
             </li>

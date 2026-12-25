@@ -1,0 +1,76 @@
+.temas-section {
+  padding-top: 14px;
+  width: 100%;
+}
+
+.temas-contenedor {
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-accent);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.temas-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.temas-header img {
+  width: 17px;
+  height: 17px;
+}
+
+.temas-header h3 {
+  color: var(--color-text);
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.temas-lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 7px;
+}
+
+.tema-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.tema-punto {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+}
+
+.tema-item p {
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.temas-otra-materia {
+  color: var(--color-text);
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .temas-contenedor {
+    padding: 16px;
+  }
+
+  .temas-lista {
+    grid-template-columns: 1fr;
+    row-gap: 9px;
+  }
+}
