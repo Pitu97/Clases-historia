@@ -13,18 +13,6 @@ const temasPorMateria = {
     'Dictaduras militares y retorno a la democracia'
   ],
 
-  universal: [
-    'Primeras civilizaciones y Edad Antigua',
-    'Grecia y Roma',
-    'Edad Media y feudalismo',
-    'Renacimiento y Humanismo',
-    'Expansión europea y conquista de América',
-    'Revolución Francesa',
-    'Revolución Industrial',
-    'Primera y Segunda Guerra Mundial',
-    'Guerra Fría y mundo contemporáneo'
-  ],
-
   latinoamericana: [
     'Pueblos originarios de América',
     'Conquista y colonización de América',

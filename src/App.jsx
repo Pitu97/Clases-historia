@@ -27,11 +27,10 @@ function App() {
     modalidadSeleccionada !== "" &&
     (!esOtraMateria || otraMateria.trim() !== "");
 
-  const NUMERO_WHATSAPP = "5493704823137";
+  const NUMERO_WHATSAPP = "5493704843498";
 
   const nombresMaterias = {
     argentina: "Historia Argentina",
-    universal: "Historia Universal",
     latinoamericana: "Historia Latinoamericana",
     contemporanea: "Historia Contemporánea",
   };

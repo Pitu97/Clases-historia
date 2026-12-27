@@ -13,12 +13,6 @@ const materias = [
     descripcion: 'De la colonia al siglo XX'
   },
   {
-    id: 'universal',
-    icono: universalIcon,
-    nombre: 'Historia Universal',
-    descripcion: 'De la Antigüedad al mundo moderno'
-  },
-  {
     id: 'latinoamericana',
     icono: latinoamericanaIcon,
     nombre: 'Historia Latinoamericana',
