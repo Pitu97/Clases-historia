@@ -114,9 +114,7 @@ Precio: ${
                   <p>
                     <span>Materia</span>
                     <strong>
-                      {esOtraMateria
-                        ? otraMateria || "Otra materia"
-                        : materiaSeleccionada || "Sin seleccionar"}
+                      {materiaSeleccionada ? nombreMateria : "Sin seleccionar"}
                     </strong>
                   </p>
 

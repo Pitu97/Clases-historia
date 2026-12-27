@@ -90,7 +90,7 @@ function Materias({
           <input
             type="text"
             id="nombreOtraMateria"
-            placeholder="Ej. Geografía, Filosofía..."
+            placeholder="Ej. Historia Regional, Historia antigua..."
             value={otraMateria}
             onChange={(e) => onOtraMateriaChange(e.target.value)}
           />
