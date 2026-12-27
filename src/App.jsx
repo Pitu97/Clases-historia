@@ -42,8 +42,7 @@ function App() {
   const nombreModalidad =
     modalidadSeleccionada === "grupal" ? "Grupal" : "Individual";
 
-  const mensajeWhatsApp = `
-¡Hola! Quisiera consultar por una clase.
+  const mensajeWhatsApp = `¡Hola! Quisiera consultar por una clase.
 
 Materia: ${nombreMateria}
 Modalidad: ${nombreModalidad}
@@ -57,8 +56,7 @@ Precio: ${
       : "A definir"
   }
 
-¡Muchas gracias!
-`;
+¡Muchas gracias!`;
 
   const enlaceWhatsApp = `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(mensajeWhatsApp)}`;
 
