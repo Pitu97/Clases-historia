@@ -8,7 +8,7 @@ function Footer() {
 
         <div className="footer-description">
             <h3 className="footer-brand">
-              Titulo de pagina
+              MD ~ Clases de Historia
             </h3>
 
             <a href="#" className="footer-contact">
@@ -19,7 +19,7 @@ function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} Titulo de Pagina.
+            © {new Date().getFullYear()} MD ~ Clases de Historia.
             Todos los derechos reservados.
           </p>
         </div>
