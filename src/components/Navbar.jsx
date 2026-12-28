@@ -6,7 +6,7 @@ function Navbar() {
       <div className="container">
 
         <a className="navbar-brand brand-name" href="#">
-          Titulo de pagina
+          Profe Mica :D
         </a>
 
         <button
